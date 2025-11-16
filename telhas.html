@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valmor Capeletti | Bonfanti Telhas de Concreto</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* BOTÃO HAMBÚRGUER */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .hamburger span {
+      width: 30px;
+      height: 3px;
+      background: #0056b3;
+      border-radius: 4px;
+      transition: .3s;
+    }
+
+    /* MENU MOBILE */
+    @media (max-width: 850px) {
+      nav ul.menu {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        width: 220px;
+        padding: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 10px;
+        z-index: 100;
+      }
+
+      nav ul.menu.open {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+
+      <div class="brand">
+        <div class="logo">
+          <img src="img/logo.png" alt="Bonfanti Telhas de Concreto">
+        </div>
+        <div class="info-vendedor">
+          <h1>Valmor Capeletti</h1>
+          <h2>Vendedor — Bonfanti Telhas de Concreto</h2>
+        </div>
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER -->
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#empresa">Empresa</a></li>
+
+          <li class="dropdown">
+            <a href="#">Produtos</a>
+            <ul class="submenu">
+              <li><a href="telhas.html">Telhas</a></li>
+              <li><a href="acessorios.html">Acessórios</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">Portfólio</a>
+            <ul class="submenu">
+              <li><a href="catalago.html">Catálogo</a></li>
+            </ul>
+          </li>
+
+          <li><a href="https://www.telhasbonfanti.com.br/simulador" target="_blank" rel="noopener">Simulador</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- JAVASCRIPT DO MENU -->
+  <script>
+    function toggleMenu() {
+      document.querySelector(".menu").classList.toggle("open");
+    }
+  </script>
+
+<main class="container">
+  <h2 class="section-title">Telhas de Concreto</h2>
+
+  <div class="grid">
+    <a href="plana.html" class="card">
+      <img src="img/plana.png" alt="Telha Plana">
+      <div class="content">
+        <h3>Telha Plana</h3>
+        <p>Design moderno, encaixe perfeito e alta durabilidade.</p>
+      </div>
+    </a>
+
+    <a href="simetrica.html" class="card">
+      <img src="img/simetrica.png" alt="Telha Simétrica">
+      <div class="content">
+        <h3>Telha Simétrica</h3>
+        <p>Equilíbrio e acabamento refinado para qualquer projeto.</p>
+      </div>
+    </a>
+
+    <a href="coppoveneto.html" class="card">
+      <img src="img/coppoveneto.png" alt="Coppo Venetto">
+      <div class="content">
+        <h3>Coppo Venetto</h3>
+        <p>Elegância com estilo clássico italiano.</p>
+      </div>
+    </a>
+  </div>
+
+  <a class="btn-orcamento" href="index.html#contato">Solicitar Orçamento</a>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Valmor Capeletti — Bonfanti Telhas de Concreto | Todos os direitos reservados</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,899 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: white;
+  border-bottom: 3px solid #0066cc;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+.btn-orcamento {
+  display: inline-block;
+  background: linear-gradient(135deg, #007bff, #0033cc);
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 30px; /* << AQUI o botão desce */
+  transition: 0.3s;
+}
+
+.btn-orcamento:hover {
+  background: linear-gradient(135deg, #007bff, #0033cc);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0052a5;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+  background: linear-gradient(135deg, #007bff, #0033cc);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* ===== HERO ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 0;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-left h2 {
+  font-size: 36px;
+  color: #0047b3;
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  border: 3px solid #0066cc;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+  margin: 60px 0;
+}
+
+.section-title {
+  font-size: 26px;
+  color: #0047b3;
+  margin-bottom: 20px;
+  border-left: 5px solid #0066cc;
+  padding-left: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card .content {
+  padding: 15px;
+}
+
+.card h3 {
+  color: #0052a5;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #555;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #003399;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    margin-top: 20px;
+  }
+}
+/* ===== SEÇÃO EMPRESA ===== */
+.empresa {
+  padding: 60px 20px;
+  background-color: #fff;
+  color: #333;
+}
+
+.container-empresa {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.texto-empresa {
+  flex: 1;
+  min-width: 300px;
+}
+
+.texto-empresa h2 {
+  color: #004aad;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #004aad;
+  padding-bottom: 5px;
+}
+
+.texto-empresa h3 {
+  color: #0099cc;
+  font-size: 20px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.texto-empresa p {
+  line-height: 1.8;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.imagem-empresa {
+  flex: 1;
+  text-align: center;
+}
+
+.imagem-empresa img {
+  max-width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  .container-empresa {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .texto-empresa h2 {
+    text-align: center;
+  }
+}
+header {
+  background-color: #fff;
+  border-bottom: 3px solid #0056d6;
+  padding: 15px 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo img {
+  height: 100px;
+}
+
+.info-vendedor h1 {
+  color: #0056d6;
+  font-size: 1.8em;
+  margin: 0;
+}
+
+.info-vendedor h2 {
+  color: #333;
+  font-size: 1em;
+  margin: 0;
+  font-weight: 400;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0056d6;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #00ffff;
+}
+header {
+  background-color: #fff;
+  border-bottom: 3px solid #0056d6;
+  padding: 15px 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  height: 100px;
+  width: auto;
+}
+
+.info-vendedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.info-vendedor h1 {
+  color: #0056d6;
+  font-size: 1.9em;
+  font-weight: 700;
+  margin: 0;
+}
+
+.info-vendedor h2 {
+  color: #333;
+  font-size: 1em;
+  font-weight: 400;
+  margin-top: 5px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0056d6;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #006eff;
+}
+/* MENU PRINCIPAL */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #0056d6;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  padding: 8px 0;
+  display: block;
+}
+
+.menu a:hover {
+  color: #00b7ffc0;
+}
+
+/* SUBMENU (dropdown) */
+.dropdown .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  min-width: 160px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  flex-direction: column;
+  z-index: 100;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.dropdown .submenu li {
+  width: 100%;
+}
+
+.dropdown .submenu a {
+  padding: 10px 15px;
+  color: #0056d6;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.dropdown .submenu a:hover {
+  background-color: #f2f2f2;
+  color: #00c3ff;
+}
+
+/* EXIBIR SUBMENU AO PASSAR O MOUSE */
+.dropdown:hover .submenu {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Ajuste para o link principal do menu */
+.dropdown > a {
+  display: inline-flex;       /* Alinha texto + seta lado a lado */
+  align-items: center;        /* Centraliza verticalmente */
+  gap: 4px;                   /* Espaço entre o texto e a seta */
+  text-decoration: none;
+}
+
+/* Seta ao lado do texto */
+.dropdown > a::after {
+  content: "▼";
+  font-size: 0.7em;
+  margin-top: 1px;            /* pequeno ajuste vertical */
+  transition: transform 0.3s ease; /* opcional: suaviza rotação */
+}
+
+/* Gira a seta quando o menu abre (opcional, efeito bonito) */
+.dropdown:hover > a::after {
+  transform: rotate(180deg);
+}
+/* Estilo do submenu (já existente) */
+.dropdown .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  min-width: 160px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  flex-direction: column;
+  z-index: 100;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+/* Mostra submenu ao passar o mouse */
+.dropdown:hover .submenu {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Ajuste do link principal com seta */
+.dropdown > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #0056d6;
+  font-weight: 600;
+}
+
+/* Adiciona seta ▼ ao lado do texto */
+.dropdown > a::after {
+  content: "▼";
+  font-size: 0.7em;
+  transition: transform 0.3s ease;
+}
+
+/* Gira a seta ao passar o mouse */
+.dropdown:hover > a::after {
+  transform: rotate(180deg);
+}
+/* ===== CONTATO ===== */
+.contato {
+  background-color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.container-contato {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contato h2 {
+  color: #0047ab;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+}
+
+.conteudo-contato {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Mapa à esquerda */
+.mapa-container {
+  flex: 1 1 45%;
+}
+
+.mapa-container iframe {
+  width: 100%;
+  height: 350px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.mapa-container iframe:hover {
+  transform: scale(1.01);
+}
+
+/* Info à direita */
+.info-lado {
+  flex: 1 1 45%;
+  text-align: left;
+}
+
+.descricao {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+.info-contato {
+  margin-bottom: 30px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05rem;
+  color: #222;
+  margin: 10px 0;
+}
+
+.item i {
+  color: #0047ab;
+  font-size: 1.3rem;
+  width: 25px;
+  text-align: center;
+}
+
+/* Botão do WhatsApp */
+.btn-whatsapp {
+  background-color: #013eaf;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-whatsapp:hover {
+  background-color: #0b51b9;
+  transform: scale(1.05);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .conteudo-contato {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-lado {
+    text-align: center;
+  }
+
+  .item {
+    justify-content: center;
+  }
+
+  .mapa-container,
+  .info-lado {
+    flex: 1 1 100%;
+  }
+}
+ul {
+  list-style-type: none; /* tira os pontos */
+  padding-left: 0;       /* tira o recuo da esquerda */
+  margin-left: 0;        /* garante alinhamento */
+}
+ul li {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+}
+.card {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.card img {
+  width: 280px; /* tamanho igual do site */
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+  background: none !important;
+  border-radius: 0;
+  filter: drop-shadow(0 8px 6px rgba(0,0,0,0.25)); /* sombra identica ao site */
+}
+
+.card h3 {
+  color: #000000;
+  font-size: 28px;
+  margin: 20px 0 10px;
+  font-weight: 600;
+}
+
+.card p {
+  color: #000000;
+  font-size: 16px;
+  max-width: 320px;
+  margin: 0 auto 25px;
+}
+
+.card a {
+  display: inline-block;
+  padding: 10px 30px;
+  background: #ffffff;
+  color: #0056a6;
+  font-weight: bold;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.card a:hover {
+  background: #000000;
+}
+.btn-produto {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 22px;
+  background-color: #1f30508f; /* branco */
+  color: #000; /* texto preto */
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 2px solid #ffffff; /* borda branca */
+  transition: 0.3s ease;
+}
+
+.btn-produto:hover {
+  background-color: transparent; /* fica transparente ao passar o mouse */
+  color: #ffffff; /* texto branco */
+  border-color: #ffffff;
+}
+
+/* Imagem principal da página de produto */
+.pagina-produto .produto-imagem img {
+  width: 320px;        /* tamanho ideal */
+  max-width: 100%;     
+  display: block;
+  margin: 0 auto;      /* centraliza */
+}
+/* ============================
+      MODAL DE IMAGEM + ZOOM
+=============================== */
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  display: block;
+  margin: 60px auto;
+  max-width: 85%;
+  max-height: 80%;
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+  border-radius: 8px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 45px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+.zoom-in {
+  transform: scale(2);
+  cursor: zoom-out;
+}
+
+/* Deixa todas as imagens de card clicáveis */
+.card img {
+  cursor: zoom-in;
+}
+.card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+.card {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.card h3,
+.card p {
+  text-decoration: none !important;
+}
+.card * {
+  text-decoration: none !important;
+}
+.grade-cores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.cor-item img {
+  width: 190px; /* tamanho das cores */
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+}
+.grade-cores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px; /* distância entre as telhas */
+  justify-items: center;
+}
+
+.cor-item {
+  text-align: center;
+}
+
+.cor-item img {
+  width: 120px;       /* AJUSTE PRINCIPAL → diminui as imagens */
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+/* CONTAINER SUPERIOR: IMAGEM + DESCRIÇÃO */
+.pagina-produto {
+  margin-top: 40px;
+}
+
+.produto-topo {
+  display: flex;
+  align-items: flex-start;      /* IMAGEM ALINHADA NO TOPO */
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* IMAGEM */
+.produto-imagem img {
+  width: 380px;                 /* tamanho muito próximo ao site Bonfanti */
+  height: auto;
+  display: block;
+}
+
+/* TEXTO */
+.produto-descricao {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* LISTA DE BENEFÍCIOS */
+.produto-beneficios {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+.produto-beneficios li {
+  margin-bottom: 8px;
+}
+
+/* SE O SITE FICAR ESTREITO, A IMAGEM DESCE */
+@media (max-width: 768px) {
+  .produto-topo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .produto-imagem img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .produto-descricao {
+    text-align: left;
+  }
+}
+/* MODAL DE IMAGENS */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  text-align: center;
+}
+
+.modal-conteudo {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 8px;
+}
+
+#descricao-img {
+  color: #fff;
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+/* BOTÃO FECHAR */
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.fechar:hover {
+  color: #ccc;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;        /* garante que fique acima de tudo */
+  background: #ffffff79;     /* fundo branco pra não ficar transparente */
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+body {
+  padding-top: 120px;   /* empurra o conteúdo para baixo */
+}

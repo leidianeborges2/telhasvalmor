@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valmor Capeletti | Bonfanti Telhas de Concreto</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* BOTÃO HAMBÚRGUER */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .hamburger span {
+      width: 30px;
+      height: 3px;
+      background: #0056b3;
+      border-radius: 4px;
+      transition: .3s;
+    }
+
+    /* MENU MOBILE */
+    @media (max-width: 850px) {
+      nav ul.menu {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        width: 220px;
+        padding: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 10px;
+        z-index: 100;
+      }
+
+      nav ul.menu.open {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+
+      <div class="brand">
+        <div class="logo">
+          <img src="img/logo.png" alt="Bonfanti Telhas de Concreto">
+        </div>
+        <div class="info-vendedor">
+          <h1>Valmor Capeletti</h1>
+          <h2>Vendedor — Bonfanti Telhas de Concreto</h2>
+        </div>
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER -->
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+<nav>
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="empresa.html">Empresa</a></li>
+
+    <li class="dropdown">
+      <a href="#">Produtos</a>
+      <ul class="submenu">
+        <li><a href="telhas.html">Telhas</a></li>
+        <li><a href="acessorios.html">Acessórios</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Portfólio</a>
+      <ul class="submenu">
+        <li><a href="catalago.html">Catálogo</a></li>
+      </ul>
+    </li>
+
+    <li><a href="https://www.telhasbonfanti.com.br/simulador" target="_blank">Simulador</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+
+    </div>
+  </header>
+
+
+  <!-- JAVASCRIPT DO MENU -->
+  <script>
+    function toggleMenu() {
+      document.querySelector(".menu").classList.toggle("open");
+    }
+  </script>
+
+
+<!-- RESTANTE DO SEU CÓDIGO MANTIDO IGUAL -->
+
+
+<main class="container pagina-produto">
+
+  <!-- Título -->
+  <h1 class="titulo-pagina">Telha Plana</h1>
+
+  <!-- Bloco superior: imagem + texto -->
+  <section class="produto-topo">
+    <div class="produto-imagem">
+      <img src="img/plana.png" alt="Telha Plana">
+    </div>
+
+    <div class="produto-descricao">
+      <p>
+        A Telha Plana apresenta um visual contemporâneo que combina minimalismo
+        e elegância. Seu formato diferenciado proporciona um acabamento uniforme
+        e sofisticado, ideal para projetos modernos e arquitetônicos.
+      </p>
+
+      <ul class="produto-beneficios">
+        <li>Design moderno e minimalista</li>
+        <li>Acabamento uniforme no telhado</li>
+        <li>Alta resistência e baixa absorção</li>
+        <li>Conforto térmico e acústico</li>
+        <li>Grande variedade de cores</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- CORES DISPONÍVEIS -->
+  <section class="cores">
+    <h2>Linha Clássica</h2>
+
+    <div class="grade-cores">
+
+      <div class="cor-item"><img src="img/telhas plana/bege colonial mesclada plana.png"><p>Bege Colonial Mesclado</p></div>
+      <div class="cor-item"><img src="img/telhas plana/bege colonial plana.png"><p>Bege Colonial</p></div>
+      <div class="cor-item"><img src="img/telhas plana/camurça mesclada plana.png"><p>Camurça Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/camurça plana.png"><p>Camurça</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/canela mesclada plana.png"><p>Canela Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/canela plana.png"><p>Canela</p></div>
+      <div class="cor-item"><img src="img/telhas plana/cinza perola mesclada plana.png"><p>Cinza Pérola Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/cinza perola plana.png"><p>Cinza Pérola</p></div>
+      <div class="cor-item"><img src="img/telhas plana/grafite plana.png"><p>Grafite</p></div>
+      <div class="cor-item"><img src="img/telhas plana/marrom mesclada plana.png"><p>Marrom Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/marrom plana.png"><p>Marrom</p></div>
+      <div class="cor-item"><img src="img/telhas plana/vermelha plana.png"><p>Vermelha</p></div>
+
+
+    </div>
+  </section>
+ <!-- CORES DISPONÍVEIS -->
+  <section class="cores">
+    <h2>Linha Premium</h2>
+
+    <div class="grade-cores">
+
+      <div class="cor-item"><img src="img/telhas plana/branco gelo plana.png"><p>Branco Gelo</p></div>
+      <div class="cor-item"><img src="img/telhas plana/flamingo plana.png"><p>Flamingo</p></div>
+      <div class="cor-item"><img src="img/telhas plana/laranja plana.png"><p>Camurça Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/marfim plana.png"><p>Marfim</p></div>
+      <div class="cor-item"><img src="img/telhas plana/pessego plana.png"><p>Pêssego</p></div>
+      <div class="cor-item"><img src="img/telhas plana/mostarda plana.png"><p>Mostarda</p></div>
+
+    </div>
+  </section>
+   <!-- CORES DISPONÍVEIS -->
+  <section class="cores">
+    <h2>Linha Nobre</h2>
+
+    <div class="grade-cores">
+
+      <div class="cor-item"><img src="img/telhas plana/nobre/branco gelo mesclada com preto plana.png"><p>Branco Gelo Mesclada com Preto</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/brano gelo mesclada com canela plana.png"><p>Branco Gelo Mesclada com Canela</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/camurça mesclada plana.png"><p>Camurça Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/canela mesclada plana.png"><p>Canela Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/marfim mesclada com marrom plana.png"><p>Marfim Mesclada com Marrom</p></div>
+      <div class="cor-item"><img src="img/telhas plana/nobre/pessego mesclada com marrrom plkana.png"><p>Pêssego Mesclada com Marrom</p></div>
+
+    </div>
+  </section>
+   <!-- CORES DISPONÍVEIS -->
+  <section class="cores">
+    <h2>Linha Frisada</h2>
+
+    <div class="grade-cores">
+
+      <div class="cor-item"><img src="img/telhas plana/canela mescladda.png"><p>Canela Mesclada</p></div>
+      <div class="cor-item"><img src="img/telhas plana/grafite planna].png"><p>Grafite</p></div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Valmor Capeletti — Bonfanti Telhas de Concreto | Todos os direitos reservados</p>
+  </div>
+</footer>
+<!-- MODAL PARA VISUALIZAR IMAGEM -->
+<div id="modal-img" class="modal">
+  <span class="fechar">&times;</span>
+  <img class="modal-conteudo" id="img-ampliada">
+  <p id="descricao-img"></p>
+</div>
+
+<script>
+  // Seleciona itens
+  const modal = document.getElementById("modal-img");
+  const modalImg = document.getElementById("img-ampliada");
+  const descricao = document.getElementById("descricao-img");
+
+  document.querySelectorAll('.cor-item img').forEach(img => {
+    img.onclick = function () {
+      modal.style.display = "block";
+      modalImg.src = this.src;
+      descricao.innerText = this.nextElementSibling.innerText;
+    }
+  });
+
+  // Botão fechar
+  document.querySelector(".fechar").onclick = function () {
+    modal.style.display = "none";
+  }
+
+  // Clique fora da imagem também fecha
+  modal.onclick = function (e) {
+    if (e.target === modal) modal.style.display = "none";
+  }
+</script>
+
+</body>
+</html>

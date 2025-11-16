@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valmor Capeletti | Bonfanti Telhas de Concreto</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* BOTÃO HAMBÚRGUER */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .hamburger span {
+      width: 30px;
+      height: 3px;
+      background: #0056b3;
+      border-radius: 4px;
+      transition: .3s;
+    }
+
+    /* MENU MOBILE */
+    @media (max-width: 850px) {
+      nav ul.menu {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        width: 220px;
+        padding: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 10px;
+        z-index: 100;
+      }
+
+      nav ul.menu.open {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+
+      <div class="brand">
+        <div class="logo">
+          <img src="img/logo.png" alt="Bonfanti Telhas de Concreto">
+        </div>
+        <div class="info-vendedor">
+          <h1>Valmor Capeletti</h1>
+          <h2>Vendedor — Bonfanti Telhas de Concreto</h2>
+        </div>
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER -->
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#empresa">Empresa</a></li>
+
+          <li class="dropdown">
+            <a href="#">Produtos</a>
+            <ul class="submenu">
+              <li><a href="telhas.html">Telhas</a></li>
+              <li><a href="acessorios.html">Acessórios</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">Portfólio</a>
+            <ul class="submenu">
+              <li><a href="catalago.html">Catálogo</a></li>
+            </ul>
+          </li>
+
+          <li><a href="https://www.telhasbonfanti.com.br/simulador" target="_blank">Simulador</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- JAVASCRIPT DO MENU -->
+  <script>
+    function toggleMenu() {
+      document.querySelector(".menu").classList.toggle("open");
+    }
+  </script>
+
+
+<!-- RESTANTE DO SEU CÓDIGO MANTIDO IGUAL -->
+
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h2>Concreto Bonfanti</h2>
+        <ul>
+          <li>Maior economia e menor custo por m² (10.4 peças);</li>
+          <li>Maior resistência à maresia e granizo;</li>
+          <li>Alta impermeabilidade;</li>
+          <li>Conforto térmico e acústico;</li>
+          <li>Encaixes perfeitos e design moderno;</li>
+          <li>Facilidade e rapidez na colocação;</li>
+          <li>Grande diversidade de cores, criando um efeito diferenciado ao telhado;</li>
+          <li>Produzido com rigoroso padrão de qualidade;</li>
+        </ul>
+        <a class="btn-orcamento" href="#contato">Solicitar Orçamento</a>
+      </div>
+      <div class="hero-img">
+        <img src="img/telha.png" alt="Telhas de concreto Bonfanti">
+      </div>
+    </section>
+
+<section id="produtos">
+  <h2 class="section-title">Nossos Produtos</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="img/coppoveneto.png" alt="Telha Coppo Vêneto">
+      <div class="content">
+        <h3>Coppo Vêneto</h3>
+        <p>Alta durabilidade e acabamento perfeito.</p>
+        <a href="coppoveneto.html" class="btn-produto">Saiba mais</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/simetrica.png" alt="Telha Simétrica">
+      <div class="content">
+        <h3>Simétrica</h3>
+        <p>Leves, resistentes e ideais para grandes áreas.</p>
+        <a href="simetrica.html" class="btn-produto">Saiba mais</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/plana.png" alt="Telha Plana">
+      <div class="content">
+        <h3>Plana</h3>
+        <p>Leves, resistentes e ideais para grandes áreas.</p>
+        <a href="plana.html" class="btn-produto">Saiba mais</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <section class="empresa" id="empresa">
+      <div class="container-empresa">
+        <div class="texto-empresa">
+          <h2>Empresa</h2>
+          <p>
+            Fundada em 2001, contando mais de 15 anos de atividades, a Telhas Bonfanti é detentora
+            de um sólido passado consagrado à produção e aperfeiçoamento da
+            telha de concreto e seus acessórios, prosseguindo, desde sempre, uma estratégia de qualidade e inovação.
+          </p>
+
+          <p>
+            Assumindo uma postura pró-ativa no setor, a Telhas Bonfanti tem investido permanentemente na criação e
+            otimização dos seus produtos, num rigoroso controle de qualidade e na adoção dos mais modernos e
+            avançados meios tecnológicos de fabricação.
+          </p>
+
+          <p>
+            A Telhas Bonfanti recorre a tecnologia de ponta, quer nos processos de fabricação, comando e controle,
+            possuindo duas unidades industriais, claramente inovadoras face aos sistemas de produção existentes
+            no mercado brasileiro, o que garante as melhores características e requisitos de
+            qualidade do produto final e respectiva cadeia de produção.
+          </p>
+
+          <h3>Diferencial na Entrega</h3>
+          <p>
+            O diferencial mantido por nossa empresa é o processo logístico que possui transporte
+            próprio e embalagem paletizada, garantindo total segurança
+            aos produtos que chegam em sua obra com o máximo de qualidade.
+          </p>
+        </div>
+
+        <div class="imagem-empresa">
+          <img src="img/fachada.png" alt="Imagem da empresa">
+          <img src="img/estoque.png" alt="Imagem do estoque">
+        </div>
+      </div>
+    </section>
+
+<section id="contato" class="contato">
+  <div class="container-contato">
+    <h2>Contato</h2>
+
+    <div class="conteudo-contato">
+      <!-- MAPA À ESQUERDA -->
+      <div class="mapa-container">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2843.5711580031693!2d-53.40109242544621!3d-27.485267817368072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94535b5d1535a289%3A0x32ac0f9a552771bd!2sBonfanti%20Telhas%20de%20Concreto!5e1!3m2!1spt-BR!2sbr!4v1762977511691!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- INFORMAÇÕES À DIREITA -->
+      <div class="info-lado">
+        <p class="descricao">
+          Entre em contato para orçamentos, dúvidas ou pedidos.
+        </p>
+
+        <div class="info-contato">
+          <div class="item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Av. Gen. Flôres da Cunha, 1240 - Centro, Seberi - RS, 98380-000</span>
+          </div>
+          <div class="item">
+            <i class="fas fa-phone"></i>
+            <span>(55) 9 9142-3680</span>
+          </div>
+        </div>
+
+        <a href="https://api.whatsapp.com/send?phone=5555991423680"
+           class="btn-whatsapp"
+           target="_blank">
+          <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Valmor Capeletti — Bonfanti Telhas de Concreto | Todos os direitos reservados</p>
+    </div>
+  </footer>
+</body>
+</html>
